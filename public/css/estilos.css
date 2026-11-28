@@ -1,0 +1,85 @@
+:root { --bs-primary: #126b64; --bs-primary-rgb: 18,107,100; --tinta: #173341; --menta: #2dd4bf; --fondo: #f3f6f8; }
+body { color: var(--tinta); background: var(--fondo); font-family: 'Segoe UI', Arial, sans-serif; }
+.btn { border-radius: 9px; padding: .65rem 1rem; font-weight: 600; }
+.btn-primary { --bs-btn-bg: #126b64; --bs-btn-border-color: #126b64; --bs-btn-hover-bg: #0b514c; --bs-btn-hover-border-color: #0b514c; --bs-btn-active-bg: #0b514c; --bs-btn-disabled-bg: #126b64; --bs-btn-disabled-border-color: #126b64; }
+.btn-outline-primary { --bs-btn-color: #126b64; --bs-btn-border-color: #126b64; --bs-btn-hover-bg: #126b64; --bs-btn-hover-border-color: #126b64; }
+.btn-link { color: #126b64; text-decoration: none; }
+.form-control, .form-select { border-radius: 8px; padding: .7rem .85rem; border-color: #d4dfe4; }
+.form-control:focus, .form-select:focus { border-color: #126b64; box-shadow: 0 0 0 .2rem rgba(18,107,100,.12); }
+.form-label { font-weight: 600; font-size: .9rem; }
+.marca { display: flex; gap: 12px; align-items: center; text-decoration: none; color: white; font-size: 25px; font-weight: 700; letter-spacing: -.7px; }
+.marca img { width: 43px; height: 43px; }
+.marca small { display: block; color: #92b0bb; font-size: 8px; letter-spacing: 1.6px; margin-top: 3px; }
+.acceso-layout { display: grid; grid-template-columns: 46% 54%; min-height: 100vh; }
+.presentacion { background: #12313f; color: white; padding: 45px 12%; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.presentacion:after { content: ''; position: absolute; width: 400px; height: 400px; border: 70px solid rgba(45,212,191,.06); border-radius: 50%; right: -260px; bottom: 80px; pointer-events: none; }
+.presentacion-texto { margin: auto 0; padding: 60px 0; z-index: 1; }
+.sobretexto { font-size: 11px; font-weight: 700; letter-spacing: 2px; color: #76dbcf; }
+.presentacion h1 { font-size: clamp(36px, 4vw, 60px); font-weight: 700; line-height: 1.12; letter-spacing: -2px; margin: 20px 0; }
+.presentacion-texto > p:not(.sobretexto) { max-width: 350px; color: #aac1cc; line-height: 1.8; }
+.mini-tarjeta { padding: 18px; margin-top: 35px; border: 1px solid #35535f; border-radius: 10px; font-size: 13px; color: #d4e9e8; }
+.punto { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--menta); margin-right: 6px; }
+.nota-presentacion { font-size: 11px; color: #8da8b5; }
+.zona-acceso { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 30px; background: white; }
+.caja-acceso { width: 390px; max-width: 100%; margin: auto; padding: 35px 0; }
+.caja-acceso h2 { font-size: 32px; font-weight: 700; letter-spacing: -1px; }
+.caja-acceso form { margin-top: 28px; }
+.ayuda-acceso { font-size: 12px; color: #71838e; text-align: center; }
+.zona-acceso footer { text-align: center; font-size: 11px; color: #83919b; }
+.app-layout { display: flex; min-height: 100vh; }
+.lateral { background: #12313f; width: 250px; flex-shrink: 0; padding: 32px 22px 22px; display: flex; flex-direction: column; position: fixed; top: 0; bottom: 0; }
+.lateral .marca { font-size: 23px; }
+.menu-etiqueta { font-size: 9px; color: #7e9fab; letter-spacing: 1.6px; margin: 44px 12px 14px; }
+.lateral nav a { display: flex; align-items: center; gap: 13px; color: #aec3cc; padding: 12px; text-decoration: none; border-radius: 8px; font-size: 14px; margin: 4px 0; }
+.lateral nav a span { width: 18px; font-size: 20px; text-align: center; }
+.lateral nav a:hover { background: #204553; color: white; }
+.lateral nav a.activo { background: #28564f; color: #96f0df; }
+.lateral nav a[hidden] { display: none; }
+.lateral-abajo { margin-top: auto; padding-top: 35px; }
+.lateral-abajo p { color: #819eaa; font-size: 11px; padding-left: 10px; }
+.btn-salir { background: #203f4d; color: #d0e0e7; font-size: 13px; }
+.btn-salir:hover { background: #305564; color: white; }
+.zona-principal { margin-left: 250px; min-width: 0; width: calc(100% - 250px); display: flex; flex-direction: column; }
+.barra-superior { background: white; border-bottom: 1px solid #e2e9ed; padding: 18px 35px; display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+#reloj { font-size: 12px; text-transform: capitalize; }
+.usuario-cabecera { display: flex; gap: 10px; align-items: center; font-size: 13px; }
+.usuario-cabecera small { display: block; color: #7a8b96; font-size: 11px; }
+.avatar { width: 38px; height: 38px; background: #e2f3ef; color: #126b64; display: grid; place-items: center; border-radius: 50%; font-size: 12px; font-weight: 700; }
+.contenido-panel { padding: 32px 35px; max-width: 1450px; width: 100%; margin: 0 auto; }
+.cabecera-vista { display: flex; gap: 15px; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+.cabecera-vista h1 { font-size: 27px; font-weight: 700; letter-spacing: -.8px; margin: 0 0 5px; }
+.cabecera-vista p { color: #7b8b97; font-size: 13px; margin: 0; }
+.panel { background: white; border: 1px solid #e1e8ed; border-radius: 13px; padding: 23px; }
+.bienvenida { background: #e2f0ed; border: 1px solid #cce4dd; border-radius: 13px; padding: 30px; margin-bottom: 25px; }
+.bienvenida h2 { font-size: 28px; font-weight: 700; }
+.bienvenida p { font-size: 14px; color: #4e6b71; margin-bottom: 0; max-width: 640px; }
+.estadistica { background: white; border: 1px solid #e1e8ed; border-radius: 12px; padding: 22px; height: 100%; }
+.estadistica small { color: #7b8b97; font-size: 12px; }
+.estadistica strong { display: block; font-size: 32px; margin: 5px 0; letter-spacing: -1px; }
+.estadistica span { font-size: 11px; color: #60847c; }
+.table { font-size: 13px; vertical-align: middle; margin-bottom: 0; }
+.table th { background: #f5f8fa; color: #788995; text-transform: uppercase; font-size: 10px; letter-spacing: .7px; border: 0; padding: 13px; white-space: nowrap; }
+.table td { padding: 15px 13px; border-color: #edf1f4; }
+.table .btn { font-size: 11px; padding: 6px 9px; }
+.etiqueta { display: inline-block; font-size: 10px; padding: 5px 8px; background: #e5f3ed; color: #227255; border-radius: 6px; }
+.etiqueta.bajo { background: #fff1d8; color: #8c6018; }
+.etiqueta.gris { background: #edf1f4; color: #697c88; }
+.buscador { max-width: 320px; font-size: 13px; }
+.tarjeta-api { height: 100%; background: white; border: 1px solid #e1e8ed; border-radius: 12px; overflow: hidden; }
+.tarjeta-api img { width: 100%; height: 170px; object-fit: contain; background: #f8fafb; padding: 15px; }
+.tarjeta-api .datos { padding: 18px; }
+.tarjeta-api h2 { font-size: 15px; font-weight: 700; min-height: 36px; }
+.tarjeta-api p { font-size: 12px; color: #7b8b97; }
+.tarjeta-api strong { font-size: 20px; display: block; margin-bottom: 12px; }
+.tarjeta-api button { width: 100%; font-size: 12px; }
+.pie-panel { margin-top: auto; border-top: 1px solid #e1e8ed; padding: 18px 35px; font-size: 10px; color: #84929d; display: flex; justify-content: space-between; gap: 10px; }
+.avisos { position: fixed; right: 20px; bottom: 20px; max-width: 400px; z-index: 2000; }
+.modal-content { border: 0; border-radius: 15px; }
+.modal-header, .modal-footer { border-color: #edf1f4; }
+.texto-vacio { text-align: center; padding: 30px; color: #7b8b97; }
+@media (max-width: 1000px) { .lateral { width: 215px; padding: 25px 15px; } .zona-principal { margin-left: 215px; width: calc(100% - 215px); } .lateral .marca { font-size: 20px; } .contenido-panel { padding: 25px; } }
+@media (max-width: 760px) {
+  .acceso-layout { grid-template-columns: 1fr; } .presentacion { padding: 25px; } .presentacion-texto { padding: 25px 0; } .presentacion h1 { font-size: 34px; } .mini-tarjeta, .nota-presentacion { display: none; }
+  .app-layout { display: block; } .lateral { position: static; width: 100%; padding: 16px; } .menu-etiqueta, .lateral-abajo p { display: none; } .lateral nav { display: flex; flex-wrap: wrap; margin-top: 15px; gap: 4px; } .lateral nav a { font-size: 12px; padding: 8px; } .lateral nav a span { display: none; } .lateral-abajo { padding-top: 10px; } .btn-salir { width: auto !important; padding: 7px 12px; }
+  .zona-principal { width: 100%; margin-left: 0; } .barra-superior { padding: 15px; } .contenido-panel { padding: 20px 15px; } .cabecera-vista { align-items: flex-start; flex-wrap: wrap; } .cabecera-vista h1 { font-size: 24px; } .bienvenida { padding: 22px; } .bienvenida h2 { font-size: 24px; } .panel { padding: 16px; } .pie-panel { padding: 18px 15px; flex-direction: column; }
+}

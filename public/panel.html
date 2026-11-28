@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel | TecnoStock</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="lateral">
+      <a class="marca" href="#inicio"><img src="img/logo.svg" alt="Logo de TecnoStock"><span>TecnoStock<small>GESTIÓN DE TECNOLOGÍA</small></span></a>
+      <p class="menu-etiqueta">ESPACIO DE TRABAJO</p>
+      <nav aria-label="Menú principal">
+        <a href="#inicio" data-vista="inicio"><span aria-hidden="true">⌂</span> Inicio</a>
+        <a href="#apirest" data-vista="apirest"><span aria-hidden="true">↗</span> APIREST</a>
+        <a href="#articulos" data-vista="articulos"><span aria-hidden="true">▤</span> Artículos</a>
+        <a href="#configuracion" data-vista="configuracion" id="enlaceConfiguracion" hidden><span aria-hidden="true">⚙</span> Configuración</a>
+        <a href="#clave" data-vista="clave"><span aria-hidden="true">◇</span> Contraseña</a>
+      </nav>
+      <div class="lateral-abajo"><p>Todo listo para trabajar.</p><button id="salir" class="btn btn-salir w-100">Salir de la aplicación</button></div>
+    </aside>
+    <div class="zona-principal">
+      <header class="barra-superior">
+        <div><span class="text-secondary small">Hoy</span><p id="reloj" class="mb-0"></p></div>
+        <div class="usuario-cabecera"><span id="avatar" class="avatar">TS</span><div><strong id="nombreUsuario"></strong><small id="perfilUsuario"></small></div></div>
+      </header>
+      <main id="contenido" tabindex="-1" class="contenido-panel">
+        <p class="text-secondary">Cargando tu espacio de trabajo…</p>
+      </main>
+      <footer class="pie-panel">Jeison Cepeda Vargas · 1005150274 <span>Programación Web · Corte 3 · 2026</span></footer>
+    </div>
+  </div>
+  <div id="avisos" class="avisos" role="status" aria-live="polite"></div>
+
+  <div class="modal fade" id="modalFormulario" tabindex="-1" aria-labelledby="tituloModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title fs-5" id="tituloModal"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <form id="formModal" novalidate><div class="modal-body"><div id="camposModal"></div><div id="errorModal" class="alert alert-danger d-none mt-3" role="alert"></div></div>
+        <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancelar</button><button type="submit" id="guardarModal" class="btn btn-primary">Guardar</button></div>
+      </form>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalConfirmar" tabindex="-1" aria-labelledby="tituloConfirmar" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-sm"><div class="modal-content">
+      <div class="modal-body p-4"><h2 class="fs-5" id="tituloConfirmar">Eliminar registro</h2><p id="textoConfirmar"></p><div class="d-flex gap-2 justify-content-end"><button class="btn btn-light" data-bs-dismiss="modal">Cancelar</button><button id="confirmarEliminar" class="btn btn-danger">Eliminar</button></div></div>
+    </div></div>
+  </div>
+  <script src="/vendor/js/bootstrap.bundle.min.js"></script>
+  <script src="js/articulos/modelo.js"></script>
+  <script src="js/articulos/vista.js"></script>
+  <script src="js/articulos/controlador.js"></script>
+  <script src="js/panel.js"></script>
+</body>
+</html>

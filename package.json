@@ -1,0 +1,28 @@
+{
+  "name": "tecnostock-corte3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proyecto Corte 3: inventario tecnológico con usuarios, perfiles, Fetch y JSON Server",
+  "author": "Jeison Cepeda Vargas",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bootstrap": "5.3.3",
+    "express": "4.21.2",
+    "json-server": "0.17.4"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.10"
+  },
+  "nodemonConfig": {
+    "ignore": [
+      "db.json"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso | TecnoStock</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="acceso">
+  <main class="acceso-layout">
+    <section class="presentacion">
+      <a href="index.html" class="marca"><img src="img/logo.svg" alt="Logo de TecnoStock"><span>TecnoStock<small>GESTIÓN DE TECNOLOGÍA</small></span></a>
+      <div class="presentacion-texto">
+        <p class="sobretexto">TU INVENTARIO, EN ORDEN</p>
+        <h1>Todo tu equipo.<br>Un solo lugar.</h1>
+        <p>Organiza tus artículos, consulta un catálogo externo y mantén el control de tus usuarios.</p>
+        <div class="mini-tarjeta"><span class="punto"></span> Inventario · Catálogo · Usuarios</div>
+      </div>
+      <p class="nota-presentacion">Programación Web / Proyecto Corte 3</p>
+    </section>
+    <section class="zona-acceso">
+      <div class="caja-acceso">
+        <p class="sobretexto text-secondary">BIENVENIDO A TECNOSTOCK</p>
+        <h2 id="tituloAcceso">Inicia sesión</h2>
+        <p class="text-secondary" id="subtituloAcceso">Ingresa tus datos para continuar.</p>
+        <div id="avisoAcceso" class="alert d-none" role="alert"></div>
+        <form id="formAcceso" novalidate>
+          <div id="campoNombre" class="mb-3 d-none">
+            <label for="nombre" class="form-label">Nombre completo</label>
+            <input id="nombre" class="form-control" maxlength="80" autocomplete="name">
+          </div>
+          <div class="mb-3"><label for="correo" class="form-label">Correo electrónico</label><input id="correo" type="email" class="form-control" autocomplete="username" required></div>
+          <div class="mb-3"><label for="clave" class="form-label">Contraseña</label><input id="clave" type="password" class="form-control" minlength="6" maxlength="100" autocomplete="current-password" required></div>
+          <div id="campoConfirmar" class="mb-3 d-none"><label for="confirmar" class="form-label">Confirmar contraseña</label><input id="confirmar" type="password" class="form-control" maxlength="100" autocomplete="new-password"></div>
+          <button type="submit" id="botonAcceso" class="btn btn-primary w-100">Ingresar</button>
+        </form>
+        <button type="button" id="cambiarModo" class="btn btn-link w-100 mt-3">¿No tienes cuenta? Regístrate</button>
+        <p class="ayuda-acceso">El registro público crea una cuenta con perfil de usuario global.</p>
+      </div>
+      <footer>Jeison Cepeda Vargas · 1005150274<br>Proyecto académico · 2026</footer>
+    </section>
+  </main>
+  <script src="js/acceso.js"></script>
+</body>
+</html>

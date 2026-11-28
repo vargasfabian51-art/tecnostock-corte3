@@ -1,0 +1,9 @@
+{
+  "usuarios": [],
+  "articulos": [
+    { "id": 1, "nombre": "Portátil de oficina", "categoria": "Computadores", "descripcion": "Equipo de referencia para labores administrativas.", "precio": 2400000, "moneda": "COP", "stock": 8 },
+    { "id": 2, "nombre": "Monitor de 24 pulgadas", "categoria": "Periféricos", "descripcion": "Monitor para estaciones de trabajo.", "precio": 580000, "moneda": "COP", "stock": 12 },
+    { "id": 3, "nombre": "Teclado y mouse USB", "categoria": "Accesorios", "descripcion": "Juego de periféricos de uso diario.", "precio": 75000, "moneda": "COP", "stock": 24 },
+    { "id": 4, "nombre": "Disco sólido de 1 TB", "categoria": "Componentes", "descripcion": "Unidad de almacenamiento de referencia.", "precio": 260000, "moneda": "COP", "stock": 4 }
+  ]
+}
